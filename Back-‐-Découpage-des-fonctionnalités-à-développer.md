@@ -1,6 +1,8 @@
 # Global
-- Systeme de notification
+- Système de notification
 - Stockage de fichiers
+- Création BDD
+- Tests fonctionnel (behat et selenium)
 
 # Gestion utilisateurs
 - CRUD utilisateurs
@@ -32,3 +34,8 @@
 - Intégration API Stripe/GoCardless
 - Rappel suivi facture (si non payé)
 - Utilisation d'un service de signature électronique ?
+
+# Statistique
+- Suivi chiffre d'affaire
+- Nombre de mission/taches...
+
