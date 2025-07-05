@@ -4,6 +4,10 @@
 - Création BDD
 - Tests fonctionnel (behat et selenium)
 
+# Infrastructure
+- Mise en place du serveur
+- Initialisation du projet
+
 # Gestion utilisateurs
 - CRUD utilisateurs
 - Mise en place de droits et permissions
